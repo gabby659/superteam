@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="cfZV?(AGGGK0,:|^`rhu">Player</variable><variable type="KIND_SpriteKind" id="+7f#;`]6@~pfz~}cmQl$">Projectile</variable><variable type="KIND_SpriteKind" id="K?VM@wxU}.ZV`@uiy$Pr">Food</variable><variable type="KIND_SpriteKind" id="b?X~}+59?5oh[adePB?[">Enemy</variable><variable type="KIND_SpriteKind" id="J,~Eevu]%*g29_1R6oU.">Text</variable><variable type="KIND_SpriteKind" id="@hV8aP[E((WVenb@cYR[">StatusBar</variable><variable id="KgPkI!n|NEMX~@+Sb?Sa">myMinimap</variable><variable id="{it:KLVZN7=@Y5.r@:Z8">mySprite</variable><variable id="IFRXr^SM(jyNDhXPlJa:">Tim</variable></variables><block type="pxt-on-start" id="D8@h`pqh_*}/%esfxGZE" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="I0[5_z?#s}I78=9kSz)@"><field name="VAR" id="IFRXr^SM(jyNDhXPlJa:">Tim</field><value name="VALUE"><shadow type="math_number" id="~$.HjPwcB{q;z5|9:{/i"><field name="NUM">0</field></shadow><block type="spritescreate" id="K[y(E(6ij[wCXHhZmDyg"><value name="img"><shadow type="screen_image_picker" id="+5;I=$j$v@=2]G*HuSYT"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . 4 4 4 4 4 4 . . . . . 
+. . . . 4 4 4 4 4 4 4 4 . . . . 
+. . . 4 4 4 4 4 4 4 4 4 4 . . . 
+. . . 4 4 2 2 2 4 4 4 4 4 . . . 
+. . . 2 2 d d 4 4 2 2 2 2 . . . 
+. . . d d b f 2 2 f b d d . . . 
+. . . d d 1 f d d f 1 d d . . . 
+. . . d d d d d d d d d d . . . 
+. . . . d d d d d d d d . . . . 
+. . 2 2 2 2 2 2 8 2 2 2 2 2 . . 
+. . 2 d 2 2 2 8 2 2 2 2 d 2 . . 
+. . 2 2 2 2 2 2 8 2 2 2 2 2 . . 
+. . . . . 6 6 6 6 6 6 . . . . . 
+. . . . . f f . . f f . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="_`tO0dzls2p[Bai$gl9I"><field name="MEMBER">Player</field></shadow></value></block></value></block></statement></block></xml>
